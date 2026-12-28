@@ -1,119 +1,34 @@
-<h1 align="center">Raj Vaibhav Rai</h1>
+# Raj Vaibhav Rai (राज वैभव राय)
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?size=25&duration=3000&color=00F7FF&center=true&vCenter=true&width=800&lines=Senior+Android+Developer;Kotlin+%7C+MVVM+%7C+Jetpack;5%2B+Years+Experience;Building+Scalable+Mobile+Apps" />
-</p>
+**Senior Android Software Developer · Kotlin · Mobile Engineering · Product Delivery**
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=rvrai&label=Profile%20Views&color=blueviolet"/>
-</p>
+I'm a native Android engineer with 7+ years of experience building and shipping business, commerce and consumer mobile applications. I work on end-to-end feature ownership, maintainable architecture, API integrations, release quality and cross-platform collaboration.
 
----
+- **Portfolio:** [rajvaibhavrai.in](https://rajvaibhavrai.in/)
+- **LinkedIn:** [Raj Vaibhav Rai](https://www.linkedin.com/in/rvrai/)
+- **GitHub:** [@rvrai](https://github.com/rvrai)
+- **Software studio:** [Vedzora](https://vedzora.com/)
 
-## 🚀 About Me
+## Professional experience
 
-* 📱 5+ years Android development
-* 🧠 MVVM, Clean Architecture, Coroutines, Flow
-* ⚡ Reduced crashes by **80%**
-* 🚀 Increased downloads by **50%**
+- **Rupyz Fintech:** Built and shipped Android modules for beat planning, expense reporting (TA/DA), location hierarchy, customer management, dynamic forms and cart workflows.
+- **TechAhead:** Designed and shipped five parental-control modules for Kido Protect; built and shipped Dolled Up and HappyMob.
+- **CEDCOSS:** Android e-commerce development, payment and API integrations, crash debugging, and mentoring junior developers; coordinated cross-platform Shopify feature integrations.
+- **Coding Brains:** Android interface and feature development, defect resolution and client collaboration.
 
----
+## Android and mobile engineering
 
-## 💼 Experience
+Kotlin, Java, Android SDK, Android Jetpack, Jetpack Compose, MVVM, Clean Architecture, Room, DataStore, Coroutines, Flow, Hilt, Dagger, Retrofit, REST APIs, Firebase and Crashlytics.
 
-**Rupyz Fintech**
+My interests also include software architecture, technical project delivery, AI-assisted engineering and a transition toward product management. I distinguish AI-assisted development from professional AI/ML model engineering.
 
-* Scalable Android apps
-* Performance optimization
+## Selected work
 
-**Techahead**
+- [Rupyz](https://play.google.com/store/apps/details?id=com.app.rupyz&hl=en_IN) — field-sales and B2B ordering workflows.
+- [Kido Protect](https://play.google.com/store/apps/details?id=com.kidoprotect.app) — parental control, accessibility, monitoring and time-based restrictions.
+- [Dolled Up](https://play.google.com/store/apps/details?id=com.app.dolledup) — Android social commerce.
+- [HappyMob](https://play.google.com/store/apps/details?id=com.app.happy_mob) — business directory and discovery.
+- [Print Studio](https://rvrai.github.io/Print-Studio-Smart-Photo-Grid-AI-Print-Layout-Designer/) — personal print-layout web project.
+- [Vedzora](https://vedzora.com/) — independent software studio for Android, commerce integration and business workflow development.
 
-* Modern Android (Flow, DataStore)
-
-**CEDCOSS**
-
-* Crash reduction (80%)
-* Payment + API integrations
-
-**Coding Brains**
-
-* End-to-end app dev
-
----
-
-## 🛠️ Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,firebase,git,github" />
-</p>
-
-
----
-
-## 🔥 Featured Projects
-
-* 👨‍👩‍👧 **Kido Protect**
-   ** Parental control & monitoring app
-
-   ** 📌 Overview
-      Parental control app for monitoring and restricting child activity.
-   ** 🛠️Tech
-       Kotlin, MVVM + Clean Architecture, Retrofit APIs, Room DB, Firebase, Coroutines + Flow, Accessibility 
-
-   ** 🔗  [https://play.google.com/store/apps/details?id=com.kidoprotect.app](https://play.google.com/store/apps/details?id=com.kidoprotect.app)
-
-* 📱 **HappyMob**
-
-  ** Business discovery platform
-
-  ** 📌 Overview
-      HappyMob is a scalable Android platform that enables users to discover, register, and interact with local businesses, improving visibility for vendors and         accessibility for users.
-  ** 🛠️Tech
-      Kotlin, MVVM + Clean Architecture, Retrofit APIs, Room DB, Firebase, Coroutines + Flow
-
-  ** 🔗 [https://play.google.com/store/apps/details?id=com.app.happy_mob](https://play.google.com/store/apps/details?id=com.app.happy_mob)
-
-* 🛍️ DolleUp – Social Commerce App
-
-  ** Social + e-commerce hybrid Android app.
-
-  ** 📌 Overview
-      Social + e-commerce hybrid Android app.
-  ** 🛠️Tech
-      Kotlin, MVVM + Clean Architecture, Retrofit APIs, Room DB, Firebase, Coroutines + Flow
-
-  ** 🔗 [https://play.google.com/store/apps/details?id=com.app.dolledup](https://play.google.com/store/apps/details?id=com.app.dolledup)
-
-* 🛒 **MageNative Shopify/WooCommerce – E-commerce App Builder**
-
-  ** Transforms Shopify/WooCommerce stores into mobile apps.
-  
-  ** 📌 Overview
-      Social + e-commerce hybrid Android app.
-  ** 🛠️Tech
-      Kotlin, MVVM + Clean Architecture, Retrofit APIs, Room DB, Firebase, Coroutines + Flow
-
-  ** 🔗 [https://play.google.com/store/apps/details?id=com.magenative.app](https://play.google.com/store/apps/details?id=com.magenative.app)
-
-* 🏦 **Rupyz**
-
-  ** B2B supply chain & order management app
-  
-  ** 📌 Overview
-      Staff Trackin and B2B supply chain & order management app
-  ** 🛠️Tech
-      Kotlin, MVVM + Clean Architecture, Retrofit APIs, Room DB, Firebase, Coroutines 
-
-  ** 🔗 [https://play.google.com/store/apps/details?id=com.app.rupyz&hl=en_IN](https://play.google.com/store/apps/details?id=com.app.rupyz)
-
-
----
-
-## 📫 Connect
-
-* LinkedIn: [https://linkedin.com/in/rvrai](https://linkedin.com/in/rvrai)
-* Portfolio: [https://rajvaibhavrai.site](https://rajvaibhavrai.site)
-
-
-
-
+For professional collaboration and opportunities, start with my [portfolio](https://rajvaibhavrai.in/) or [LinkedIn profile](https://www.linkedin.com/in/rvrai/).
