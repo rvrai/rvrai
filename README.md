@@ -1,13 +1,14 @@
+<p align="center"><img src="./assets/profile-banner.svg" alt="Raj Vaibhav Rai — Senior Android engineering and product delivery" width="100%" /></p>
+
 # Raj Vaibhav Rai (राज वैभव राय)
 
 **Senior Android Software Developer · Kotlin · Mobile Engineering · Product Delivery**
 
 I'm a native Android engineer with 7+ years of experience building and shipping business, commerce and consumer mobile applications. I work on end-to-end feature ownership, maintainable architecture, API integrations, release quality and cross-platform collaboration.
 
-- **Portfolio:** [rajvaibhavrai.in](https://rajvaibhavrai.in/)
-- **LinkedIn:** [Raj Vaibhav Rai](https://www.linkedin.com/in/rvrai/)
-- **GitHub:** [@rvrai](https://github.com/rvrai)
-- **Software studio:** [Vedzora](https://vedzora.com/)
+[**Portfolio**](https://rajvaibhavrai.in/) · [**LinkedIn**](https://www.linkedin.com/in/rvrai/) · [**GitHub**](https://github.com/rvrai) · [**Vedzora**](https://vedzora.com/)
+
+---
 
 ## Professional experience
 
@@ -18,9 +19,16 @@ I'm a native Android engineer with 7+ years of experience building and shipping 
 
 ## Android and mobile engineering
 
-Kotlin, Java, Android SDK, Android Jetpack, Jetpack Compose, MVVM, Clean Architecture, Room, DataStore, Coroutines, Flow, Hilt, Dagger, Retrofit, REST APIs, Firebase and Crashlytics.
+| Area | Tools and practices |
+| :-- | :-- |
+| Native development | Kotlin, Java, Android SDK, Android Jetpack, Jetpack Compose |
+| Architecture | MVVM, Clean Architecture, Coroutines, Flow, Hilt, Dagger |
+| Data and integrations | Room, DataStore, Retrofit, REST APIs, Firebase |
+| Reliability | Crashlytics, debugging, release ownership |
 
 My interests also include software architecture, technical project delivery, AI-assisted engineering and a transition toward product management. I distinguish AI-assisted development from professional AI/ML model engineering.
+
+---
 
 ## Selected work
 
