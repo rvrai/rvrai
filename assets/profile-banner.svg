@@ -5,5 +5,10 @@
 <rect x="50" y="44" width="72" height="4" rx="2" fill="url(#accent)"/>
 <text x="50" y="89" fill="#f4f7f7" font-family="Arial,sans-serif" font-size="39" font-weight="700">Raj Vaibhav Rai</text>
 <text x="51" y="124" fill="#a5d8cc" font-family="Arial,sans-serif" font-size="18" letter-spacing=".65">ANDROID ENGINEERING · PRODUCT DELIVERY</text>
-<g font-family="Arial,sans-serif" font-size="15" fill="#d6e9ed"><rect x="50" y="151" width="111" height="30" rx="15" fill="#204354"/><text x="67" y="171">7+ years</text><rect x="172" y="151" width="82" height="30" rx="15" fill="#204354"/><text x="190" y="171">Kotlin</text><rect x="265" y="151" width="127" height="30" rx="15" fill="#204354"/><text x="281" y="171">Jetpack Compose</text><rect x="402" y="151" width="125" height="30" rx="15" fill="#204354"/><text x="418" y="171">Native mobile</text></g>
+<g font-family="Arial,sans-serif" font-size="16" font-weight="500" fill="#d6e9ed" text-anchor="middle">
+<rect x="50" y="149" width="126" height="34" rx="17" fill="#204354"/><text x="113" y="171.5">7+ years</text>
+<rect x="188" y="149" width="100" height="34" rx="17" fill="#204354"/><text x="238" y="171.5">Kotlin</text>
+<rect x="300" y="149" width="194" height="34" rx="17" fill="#204354"/><text x="397" y="171.5">Jetpack Compose</text>
+<rect x="506" y="149" width="150" height="34" rx="17" fill="#204354"/><text x="581" y="171.5">Native mobile</text>
+</g>
 <path d="M50 206h1000" stroke="#83b9b4" opacity=".27"/></svg>
