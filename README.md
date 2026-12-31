@@ -51,3 +51,13 @@ My interests also include software architecture, technical project delivery, AI-
 ## 🤝 Connect
 
 For professional collaboration and opportunities, start with my [portfolio](https://rajvaibhavrai.in/) or [LinkedIn profile](https://www.linkedin.com/in/rvrai/).
+
+## Help Us Build New
+
+If you found this project useful, you can buy me a coffee via UPI (India). It is completely optional; access to the project does not depend on contributing.
+
+<img src=".github/upi-support.png" width="180" height="180" alt="UPI payment QR for voluntary support" />
+
+**UPI ID:** `rvrai1998@oksbi` · **Recipient:** RAJ VAIBHAV RAI
+
+Choose any amount and verify the recipient name in your UPI app before paying. [Support page](https://vedzora.com/#support).
